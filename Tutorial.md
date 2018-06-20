@@ -16,4 +16,4 @@ New villagers will spawn based on your housing capacity
 
 Houses stock up with wheat and wood to use for their fires and eating
 
-Ask Questions in #question-land so the instructions stay here
+Ask Questions in #question-land on the discord
