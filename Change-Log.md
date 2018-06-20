@@ -33,3 +33,15 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Loading no longer reuses phrases
 - Inspector UI blocked people from interacting
 - Fixed town center ghost
+
+## 0.0.1 - 2018-06-13
+### Added
+- Core base city building mechanics
+- Foresters
+- Quarrys
+- Villagers
+- Town Centers
+- Roads
+- Houses
+- World
+- Farm
