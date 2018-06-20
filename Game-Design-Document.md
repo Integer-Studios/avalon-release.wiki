@@ -88,3 +88,4 @@ Avalon’s initial release will be for Desktop. Luckily, due to the malleability
 ![Villagers going about their daily routine](https://lilsumn.com/assets/img/screen_2.png)
 ![A grand port town](https://lilsumn.com/assets/img/concept.jpg)
 ![New Terrain Concept](https://lilsumn.com/assets/img/land.png)
+![A humble mountain town](https://lilsumn.com/assets/img/snow.png)
