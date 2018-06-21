@@ -82,6 +82,10 @@ We are currently running weekly playtests for our swiftly growing, heavily invol
 
 Avalon’s initial release will be for Desktop. Luckily, due to the malleability of the underlying SpatialOS simulation, it will be easy for the game to be ported not only to console - but mobile, the fastest growing market in the industry. In addition to the technical feasibility, Avalon’s low poly art style and simplistic UX makes it a prime candidate for the ultimate cross-playable strategy game.
 
+## Monetization
+
+Avalon's current plan for pricing is a monthly subscription model. The price will be between $10 and $20 USD a month.
+
 ## Screenshots
 
 ![A town](https://lilsumn.com/assets/img/screen_1.png)
