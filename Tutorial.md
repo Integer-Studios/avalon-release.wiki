@@ -3,7 +3,7 @@
 - Welcome to the word! you are probably on a big mountain, use the arrow keys or WASD to move around, use Q and E to rotate. You can click on anything to inspect it
 - Lets make a town! open the build menu, and select town center, place it anywhere you like. You will see large bounded areas called regions, these define larger areas of automation like a county, your town's claimed land will be included in one of these.
 - Great spot! now your villagers are probably wandering around, chop some trees by right clicking on some trees near your town center and selecting chop
-- They will stock up your town center with some wood, in the build menu, you should have unlocked the shack! build a few of these, maybe a farm etc
+- They will stock up your town center with some wood, in the build menu, you should have unlocked the road and the shack! All buildings in the game need to be placed facing a road (except town centers, granaries, farms and roads of course)
 
 Villagers work automatically, build building or designate trees to chop and the will do it
 logging shack makes them auto chop wood
@@ -15,5 +15,7 @@ Quarry lets them gather stone from a rock (quarry has to face the rock to allow 
 New villagers will spawn based on your housing capacity
 
 Houses stock up with wheat and wood to use for their fires and eating
+
+You can't remove buildings yet, so be careful with your placement!
 
 Ask Questions in #question-land on the discord
