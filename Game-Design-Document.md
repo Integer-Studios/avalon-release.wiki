@@ -8,7 +8,7 @@ Avalon’s design focuses on accessible depth - bringing a Rimworld or Dwarf For
 
 ## Team
 
-The core team of LilSumn consists of its two founders, Jake Trefethen and Quinn Finney. Long time friends with a history both in dev, gaming and business ventures, The LilSumn team presents unique advantages over the common studio for the project. On top of an intense love for the project, the team has extensive experience is production-level scalable web development, venture capital, and enterprise consulting.
+The core team of LilSumn consists of its two founders, Jake Trefethen and Quinn Finney. Long time friends with a history in development, gaming and business, The LilSumn team presents unique advantages over the common studio for the project. On top of an intense love for the project, the team has extensive experience is production-level scalable web development, venture capital, and enterprise consulting.
 
 Jake Trefethen - Co Founder
 * 8 Years freelance web / native mobile app / web app development / UX
