@@ -4,6 +4,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.1.0] - 2018-06-27
+### Added
+- Wants Editor for Stockpiles
+- Remove Building Button
+- Button to Change Number of Workers at a forester or quarry
+- Villager Death (from starvation)
+- New Item! Corpse.
+- Hunger Notifications for Villagers
+
+### Changed
+- Significant Balancing Changes
+- Improved Item Management 
+- You now respawn at your town when logging back in
+
+### Fixed
+- Villagers Break Eventually
+- Infinite Item March
+- Farms no longer break at random
+
 ## [0.0.2] - 2018-06-19
 ### Added
 - Stockpile Building
