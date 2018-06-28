@@ -10,10 +10,10 @@
 * Villagers work automatically, build buildings or designate trees to chop and the will do it
 * logging shack makes them auto chop wood
 * Logging shack will make them routinely chop trees
-* Quarry lets them gather stone from a rock (quarry has to face the rock to allow placement)
+* Quarry lets them gather stone from a rock (quarry has to face the rock to allow placement and face a road) Make sure the road is not touching the boulder!
 * New villagers will spawn based on your housing capacity
 * Houses stock up with wheat and wood to use for their fires and eating
-* You can't remove buildings yet, so be careful with your placement!
+* You can remove buildings by inspecting them (clicking) and hitting Remove Building; CAREFUL! Villagers won't save any of the items in a building before its destroyed (yet)
 
 ## Questions
 
