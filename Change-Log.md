@@ -4,6 +4,39 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.2.1] - 2018-07-11
+### Added
+- Day/Night in Login Screen
+- Building Lights (houses only)
+- Foresters can replant trees
+
+### Changed
+- Repopulation is random and takes longer
+- Inventories aren't directly visualized but instead use percentages
+- Much larger inventories
+- Borders are now lines
+- Item piles can now be used for tasks 
+
+### Fixed
+- Villagers holding items display in inventory
+- You can no longer infinitely place buildings when out of resources
+- Pseudo (baked) pieces not respawning on time out
+
+## [0.2.0] - 2018-07-01 
+### Added
+- Low Poly (smooth) terrain
+- LOD Stepper Scheme
+- Model LOD's
+- Day/Night Cycle
+
+### Changed
+- New Roads
+- Trees and Rocks are baked into terrain, much faster for loading
+- _Much_ higher render distance
+- Villagers Snap to Terrain
+- FPS Controller angles
+- Buildings snap to highest point on tile
+
 ## [0.1.0] - 2018-06-27
 ### Added
 - Wants Editor for Stockpiles
