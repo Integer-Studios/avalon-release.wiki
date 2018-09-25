@@ -43,7 +43,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Auto Face Buildings toward Roads
 - [EVEN MORE]
 
-###Changed
+### Changed
 - Start as a Settler now
 - Not all items take up 1 square unit
 - Can only build certain buildings based on group mode
@@ -59,7 +59,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Better ability to interpret nearest group 
 - [So Many Other Things]
 
-###Fixed
+### Fixed
 - General Game Balance
 - Villagers being very inefficient 
 - Villager hunger being annoying
