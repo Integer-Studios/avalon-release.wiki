@@ -17,7 +17,7 @@
 
 ## Tips
 
-* Villagers work automatically, build buildings or designate trees to chop and the will do it
+* Villagers work automatically, build buildings or designate trees to chop and they will do it
 * Forester will make them routinely chop trees
 * Quarry lets them gather stone from a rock, iron deposit, salt deposit or coal deposit. (quarry has to face the rock to allow placement and face a road) Make sure the road is not touching the deposit!
 * New villagers will spawn based on your housing capacity and happiness. 
