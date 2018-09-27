@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Biomes
 - Forest Biome
 - Prairie Biome
+- Desert Biome
 - Camp with any Unit to eat / collect food
 - Visit your towns with your units for them to eat and sleep
 - Berries
@@ -31,7 +32,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Building Feedback
 - New trees! 
 - New rocks!
-- Villager Happiness 
+- Villager Happiness (Controls Repopulation)
 - Chunk based resource bonuses 
 - Certain Units have different speeds
 - Roads speed units / villagers up
@@ -41,6 +42,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - World Date
 - Town / Unit Nametags
 - Auto Face Buildings toward Roads
+- Coal Deposits
+- Salt Deposits
+- Luxury Item System (+Happiness)
 - [EVEN MORE]
 
 ### Changed
