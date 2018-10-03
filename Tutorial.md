@@ -1,31 +1,53 @@
-# Tutorial
+## INTRO
+* social realtime city builder
+* idea is players can build cities and interact via units by trading, fighting, and engaging in politics
+* Think of a casual city builder with realtime/social and civ-like elements built in
+* Everyone has a house / family / nation
+* Start with 1 settler unit, you know nothing about the world
 
-* Welcome to the word! You have spawned with a settler unit, select them (click on the name tag) if they're not already. (You can tell that they are selected by looking at the name in the top left, if it says "Wilderness" nothing is selected!)
-* You can right click on a tile for them to move there, or press "F" and you can control them using WASD. Hit ESC at anytime to deselect the unit. 
-* Your first goal will be to find a place to settle. You can camp by clicking the campfire icon. This will open the chunk selection menu where you can see resource bonuses per chunk. 
-* Once you've selected a chunk, the unit will move to the center and setup camp. 
-* After they've finished setting up camp, you can gather berries, chop trees, settle or disembark. The settle button is the Flag icon and the disembark icon is the X. Disembark will make them break down camp and get ready to move again.
-* If you click the flag, it will allow you to place a town center in the chunk you've camped in or any adjacent chunk. This will be the center of your town! Place the town center and name the town. 
-* In the build menu, you should have unlocked the road and the shack! All buildings in the game need to be placed facing a road (except town centers, stockpiles, granaries, farms and roads of course) and roads need to be attached to either the town center or another road. 
-* You can manually chop trees and gather berries by right clicking on them (you need to own the chunk!) 
-* You can make more units using the Units menu. These will take any villager from your town and the resources instantly. Make sure you have the villagers to spare...
-* Explorers move much faster than other units
-* Traders can carry items and shop at shops
-* Swordsmen can... sword
-* Settlers can make new towns
-* When you are ready for trade you can either setup a shop to buy/sell any item or you can visit a town with a trader to buy and sell items
+## WALKING AROUND WITH SETTLER
+* A unit is a group of characters. It's like a unit from civ, but these are real characters with names, that need to eat, and can interact in emergent ways
+* You will be good on food for a while, so feel free to explore a bit
+* You can explore around in first person or point and click
+* there will be a map / strategy view - you'll be expanding your fog of war while exploring like this
+* pick somewhere to settle, lots of options with biomes / chunk based bonuses - let's pick somewhere balanced
+* Hit the camp button to select a chunk to camp in
 
-## Tips
+## GROUP MODES
+* This is camp mode - all units have the ability to camp. In this mode they have a small area to automate within, can eat freely, and rest after walking for long periods of time. On automated longer journeys they will do this automatically
+* To turn this camp into a town, hit the settle button, place town center, name town
 
-* Villagers work automatically, build buildings or designate trees to chop and they will do it
-* Forester will make them routinely chop trees
-* Quarry lets them gather stone from a rock, iron deposit, salt deposit or coal deposit. (quarry has to face the rock to allow placement and face a road) Make sure the road is not touching the deposit!
-* New villagers will spawn based on your housing capacity and happiness. 
-* Happiness comes from having enough food at first, but as the town grows will require more and more variety of luxury resources. To keep growing your town past a certain point you'll need to keep a constant supply of luxury resources such as salt or berries! 
-* Houses stock up with wheat and luxury resources to use for eating
-* You can remove buildings by inspecting them (clicking) and hitting Remove Building; CAREFUL! Villagers won't save any of the items in a building before its destroyed (yet)
-* Use the chat to find people trading things you need! 
+## SETTLED MODE
+* great, you've founded your first town. In settled towns there are two main menus of interest - the build and the parties menu
+* the build menu shows building you can build, the parties menu shows units you can build.
+* let's start on the build menu - the villagers will want some houses, build a few of those - each building costs different resources which can be seen below the icon
+* Before you run out of food, you should also build some farms - this is one of many automated worksites - whether you are on or offline, villagers will sleep at night and work here during the day (a 5 minute realtime cycle) 
+* this operates as the core of an idle-like mechanic - build up resources offline, log in to spend / build / expand with them
+* The other main menu here is units - units are the main mode of interaction with other players. Each has a special purpose, and costs resources and villagers to create.
+* go ahead and create an explorer unit. These are cheap and can move around fast. Us these to scout out areas in fog of war and check out other towns / initiate contact with other players
 
-## Questions
+## SOCIAL
+* the social interaction in avalon is driven by the fiction layer of world politics. You are a newcomer and have many towns, alliances, and players to meet. Using your explorer you can find some of these towns. Local based chat is planned that would allow these explorers to further facilitate conversation when in other towns (ie you can initiate a chat only when in the other player's town)
 
-You can ask questions in #question-land on the Avalon discord!
+## TRADE
+* Let's check out some other units. Obvious choice - swordsmen. How does combat work? we'll find out soon. For now we have a bigger issue - we need steel. Steel is made with the forge. You need iron ore and you need coal to fuel the forge. Looks like you have some coal, but no iron.
+* One of the major USPs of avalon is inter-player trade. Many resources are distributed across the map unevenly, creating the need for players to constantly trade with each other and develop intricate trade networks.
+* This is a major driver of social interaction, as the more you trade the more you can progress.
+* first let's build a shop to passively buy iron. This will allow you to buy iron at a preset price while offline
+* Next, let's build a trader and go try to sell some of that coal. Maybe we'll even find some iron out there.
+* look a store, go there, right click it. buy some iron, sell some coal
+* yay we did it, and we even made some money, go back - oh damn we made even more money
+
+## COMABT
+* so let's get to that sword unit
+* build a sword unit
+* combat in avalon is very numbers-based, can't revolve around a lot of coordination when players are offline so much
+* Currently, swordsmen can be used to capture enemy units and fight other swordsmen. They are primarily used to screw up other players trade routes etc
+* Eventually, we want to build this out into a very siege centric approach for taking towns. Open field battles could happen, but will be rare when players are offline so much
+* imagine a wall, with 2 real life days worth of life, and assulting army outside, and a player defending it
+* war ends with agreements rather than destruction, usually economic in nature - players will agree to pay tribute etc to the winner rather than fully one their town
+* all of this is aimed at making combat interesting as a strategic tool rather than a destructive force to the world building effort
+
+## SUMMARY
+* overall, the idea is that using these mechanics, avalon can serve to create a player-made world, with it's own growing history, conflicts, and intricate network. You can imagine logging into a bustling city, traders and ships coming in and out all day, moving vast amounts of resources across a large spatialOS world. 
+* Strategic mode and map - not in yet but will allow automation of units and access from cross platform devices like iOS. This will allow players to stay engaged 24/7 with the growing world around them, with the city builder serving as the fiction layer below
